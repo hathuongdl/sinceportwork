@@ -8,7 +8,7 @@ author:
   github: "https://github.com/hathuongdl"
   avatar: "/assets/images/avatar.png"   # place your photo at assets/images/
 
-baseurl: ""
+baseurl: "buffalo-portfolio"
 url: "https://yourusername.github.io"
 
 # Plugins
