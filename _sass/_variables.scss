@@ -1,0 +1,50 @@
+// ─── Color Palette ───────────────────────────────────────────────────────────
+$color-primary:      #0A4B7C;   // Deep ocean — nav, headings, CTAs
+$color-secondary:    #1A7BC4;   // Mid blue — links, hover states
+$color-accent:       #00B4CC;   // Teal — badges, highlights
+$color-accent-light: #E0F7FA;   // Very light teal — badge backgrounds
+$color-light-bg:     #EBF5FB;   // Section alternating background
+$color-white:        #FFFFFF;
+$color-text:         #2C3E50;   // Body text
+$color-text-muted:   #6B7E8F;   // Meta, subtitles
+$color-border:       #D0E4F0;   // Card borders, dividers
+$color-code-bg:      #F0F7FF;   // Inline code background
+
+// ─── Typography ──────────────────────────────────────────────────────────────
+$font-heading: 'Montserrat', sans-serif;
+$font-body:    'Inter', sans-serif;
+$font-code:    'Fira Code', monospace;
+
+$font-size-base: 16px;
+$font-size-sm:   0.875rem;
+$font-size-lg:   1.125rem;
+$font-size-xl:   1.5rem;
+$font-size-2xl:  2rem;
+$font-size-3xl:  2.75rem;
+
+$line-height-base: 1.7;
+
+// ─── Spacing ─────────────────────────────────────────────────────────────────
+$space-xs:  0.25rem;
+$space-sm:  0.5rem;
+$space-md:  1rem;
+$space-lg:  1.5rem;
+$space-xl:  2rem;
+$space-2xl: 3rem;
+$space-3xl: 5rem;
+
+// ─── Layout ──────────────────────────────────────────────────────────────────
+$max-width:       1100px;
+$nav-height:      64px;
+$border-radius:   8px;
+$border-radius-lg: 16px;
+
+// ─── Shadows ─────────────────────────────────────────────────────────────────
+$shadow-sm:  0 1px 4px rgba(10, 75, 124, 0.08);
+$shadow-md:  0 4px 16px rgba(10, 75, 124, 0.12);
+$shadow-lg:  0 8px 32px rgba(10, 75, 124, 0.16);
+$shadow-hover: 0 8px 28px rgba(10, 75, 124, 0.22);
+
+// ─── Transitions ─────────────────────────────────────────────────────────────
+$transition-fast:   all 0.15s ease;
+$transition-normal: all 0.25s ease;

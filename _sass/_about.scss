@@ -1,0 +1,208 @@
+// ─── About Hero ──────────────────────────────────────────────────────────────
+.about-hero {
+  background: linear-gradient(135deg, $color-primary 0%, #1A6BAA 60%, #0E8BAE 100%);
+  padding: $space-3xl $space-xl;
+}
+
+.about-profile {
+  max-width: $max-width;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: $space-3xl;
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    text-align: center;
+    gap: $space-xl;
+  }
+}
+
+.about-avatar {
+  flex-shrink: 0;
+
+  .avatar-placeholder,
+  .avatar-image {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 4px solid rgba(255,255,255,0.3);
+    box-shadow: $shadow-lg;
+  }
+
+  .avatar-placeholder {
+    background: linear-gradient(135deg, $color-accent, darken($color-accent, 15%));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: $font-heading;
+    font-size: 2.25rem;
+    font-weight: 800;
+    color: $color-white;
+  }
+
+  .avatar-image {
+    object-fit: cover;
+  }
+}
+
+.about-intro {
+  .about-hello {
+    font-family: $font-heading;
+    font-size: $font-size-sm;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: $color-accent;
+    margin-bottom: $space-xs;
+  }
+
+  .about-name {
+    color: $color-white;
+    font-size: $font-size-3xl;
+    margin-bottom: $space-xs;
+
+    @media (max-width: 768px) { font-size: $font-size-2xl; }
+  }
+
+  .about-title {
+    font-family: $font-heading;
+    font-size: $font-size-lg;
+    font-weight: 500;
+    color: rgba(255,255,255,0.7);
+    margin-bottom: $space-lg;
+  }
+
+  .about-bio {
+    font-size: $font-size-base;
+    color: rgba(255,255,255,0.85);
+    line-height: 1.8;
+    max-width: 580px;
+    margin-bottom: $space-xl;
+
+    @media (max-width: 768px) { max-width: 100%; }
+  }
+
+  .about-social {
+    display: flex;
+    gap: $space-md;
+    flex-wrap: wrap;
+
+    @media (max-width: 768px) { justify-content: center; }
+  }
+}
+
+// ─── About Body (two columns) ─────────────────────────────────────────────────
+.about-body {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: $space-3xl;
+  align-items: start;
+
+  .section-label {
+    display: inline-block;
+    font-family: $font-heading;
+    font-size: $font-size-sm;
+    font-weight: 700;
+    color: $color-accent;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: $space-sm;
+  }
+
+  h2 {
+    margin-bottom: $space-xl;
+  }
+
+  @media (max-width: 900px) {
+    grid-template-columns: 1fr;
+    gap: $space-2xl;
+  }
+}
+
+// ─── Timeline ────────────────────────────────────────────────────────────────
+.timeline {
+  position: relative;
+  padding-left: $space-xl;
+
+  &::before {
+    content: '';
+    position: absolute;
+    left: 7px;
+    top: 8px;
+    bottom: 0;
+    width: 2px;
+    background: linear-gradient(to bottom, $color-accent, $color-border);
+  }
+}
+
+.timeline-item {
+  position: relative;
+  padding-bottom: $space-2xl;
+
+  &:last-child {
+    padding-bottom: 0;
+  }
+}
+
+.timeline-marker {
+  position: absolute;
+  left: calc(-#{$space-xl} + 1px);
+  top: 6px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: $color-accent;
+  border: 3px solid $color-white;
+  box-shadow: 0 0 0 2px $color-accent;
+  z-index: 1;
+
+  &--education {
+    background: $color-secondary;
+    box-shadow: 0 0 0 2px $color-secondary;
+  }
+}
+
+.timeline-content {
+  background: $color-white;
+  border: 1px solid $color-border;
+  border-radius: $border-radius-lg;
+  padding: $space-lg;
+  box-shadow: $shadow-sm;
+  transition: $transition-normal;
+
+  &:hover {
+    box-shadow: $shadow-md;
+    border-color: $color-accent;
+  }
+}
+
+.timeline-period {
+  font-family: $font-heading;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: $color-accent;
+  margin-bottom: $space-xs;
+}
+
+.timeline-role {
+  font-size: $font-size-lg;
+  color: $color-primary;
+  margin-bottom: $space-xs;
+}
+
+.timeline-company {
+  font-size: $font-size-sm;
+  font-weight: 600;
+  color: $color-text-muted;
+  margin-bottom: $space-sm;
+}
+
+.timeline-desc {
+  font-size: $font-size-sm;
+  color: $color-text;
+  line-height: 1.7;
+  margin-bottom: $space-md;
+}

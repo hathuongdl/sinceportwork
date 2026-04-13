@@ -1,0 +1,35 @@
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-brand">
+      <span class="logo-icon">&#9650;</span>
+      <span>{{ site.author.name | default: "BI Portfolio" }}</span>
+      <p class="footer-tagline">{{ site.author.title | default: "Business Intelligence Analyst" }}</p>
+    </div>
+    <div class="footer-links">
+      <h4>Explore</h4>
+      <ul>
+        <li><a href="{{ '/notebooks' | relative_url }}">Notebooks</a></li>
+        <li><a href="{{ '/sql' | relative_url }}">SQL Scripts</a></li>
+        <li><a href="{{ '/visuals' | relative_url }}">Visuals</a></li>
+        <li><a href="{{ '/results' | relative_url }}">Results</a></li>
+      </ul>
+    </div>
+    <div class="footer-connect">
+      <h4>Connect</h4>
+      <ul>
+        {% if site.author.github %}
+        <li><a href="{{ site.author.github }}" target="_blank" rel="noopener">GitHub</a></li>
+        {% endif %}
+        {% if site.author.linkedin %}
+        <li><a href="{{ site.author.linkedin }}" target="_blank" rel="noopener">LinkedIn</a></li>
+        {% endif %}
+        {% if site.author.email %}
+        <li><a href="mailto:{{ site.author.email }}">Email</a></li>
+        {% endif %}
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; {{ site.time | date: "%Y" }} {{ site.author.name | default: "BI Portfolio" }}. Built with Jekyll &amp; GitHub Pages.</p>
+  </div>
+</footer>

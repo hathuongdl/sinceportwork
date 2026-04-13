@@ -1,0 +1,19 @@
+<nav class="site-nav">
+  <div class="nav-container">
+    <a class="nav-logo" href="{{ '/' | relative_url }}">
+      <span class="logo-icon">&#9650;</span>
+      <span class="logo-text">{{ site.author.name | default: "BI Portfolio" }}</span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links">
+      <li><a href="{{ '/' | relative_url }}" {% if page.url == '/' %}class="active"{% endif %}>Home</a></li>
+      <li><a href="{{ '/notebooks' | relative_url }}" {% if page.url contains 'notebooks' %}class="active"{% endif %}>Notebooks</a></li>
+      <li><a href="{{ '/sql' | relative_url }}" {% if page.url contains 'sql' %}class="active"{% endif %}>SQL</a></li>
+      <li><a href="{{ '/visuals' | relative_url }}" {% if page.url contains 'visuals' %}class="active"{% endif %}>Visuals</a></li>
+      <li><a href="{{ '/results' | relative_url }}" {% if page.url contains 'results' %}class="active"{% endif %}>Results</a></li>
+      <li><a href="{{ '/about' | relative_url }}" {% if page.url contains 'about' %}class="active"{% endif %}>About</a></li>
+    </ul>
+  </div>
+</nav>

@@ -1,0 +1,89 @@
+---
+layout: default
+---
+
+<div class="project-header">
+  <div class="container">
+    <nav class="breadcrumb">
+      <a href="{{ '/' | relative_url }}">Home</a>
+      <span class="separator">/</span>
+      {% assign section = page.category | default: "project" %}
+      {% if section == "notebook" %}
+        <a href="{{ '/notebooks' | relative_url }}">Notebooks</a>
+      {% elsif section == "sql" %}
+        <a href="{{ '/sql' | relative_url }}">SQL</a>
+      {% elsif section == "visual" %}
+        <a href="{{ '/visuals' | relative_url }}">Visuals</a>
+      {% elsif section == "result" %}
+        <a href="{{ '/results' | relative_url }}">Results</a>
+      {% endif %}
+      <span class="separator">/</span>
+      <span class="current">{{ page.title }}</span>
+    </nav>
+
+    <div class="project-meta">
+      {% if section == "notebook" %}
+        <span class="badge badge--notebook">Notebook</span>
+      {% elsif section == "sql" %}
+        <span class="badge badge--sql">SQL</span>
+      {% elsif section == "visual" %}
+        <span class="badge badge--visual">Visual</span>
+      {% elsif section == "result" %}
+        <span class="badge badge--result">Result</span>
+      {% endif %}
+
+      {% if page.date %}
+        <span style="color: var(--color-text-muted, #6B7E8F); font-size: 0.875rem;">
+          {{ page.date | date: "%B %Y" }}
+        </span>
+      {% endif %}
+    </div>
+
+    <h1>{{ page.title }}</h1>
+
+    {% if page.description %}
+      <p class="project-description">{{ page.description }}</p>
+    {% endif %}
+
+    <div class="project-actions">
+      {% if page.notebook_url %}
+        <a href="{{ page.notebook_url }}" target="_blank" rel="noopener" class="btn btn--secondary">View Notebook</a>
+      {% endif %}
+      {% if page.github_url %}
+        <a href="{{ page.github_url }}" target="_blank" rel="noopener" class="btn btn--ghost">GitHub</a>
+      {% endif %}
+      {% if page.live_url %}
+        <a href="{{ page.live_url }}" target="_blank" rel="noopener" class="btn btn--secondary">Live Dashboard</a>
+      {% endif %}
+      {% if page.pdf_url %}
+        <a href="{{ page.pdf_url }}" target="_blank" rel="noopener" class="btn btn--ghost">Download PDF</a>
+      {% endif %}
+    </div>
+
+    {% if page.tools %}
+      <div class="tag-row">
+        <span class="tag-row__label">Tools</span>
+        <div class="tags">
+          {% for tool in page.tools %}
+            <span class="tag tag--tool">{{ tool }}</span>
+          {% endfor %}
+        </div>
+      </div>
+    {% endif %}
+
+    {% if page.tags %}
+      <div class="tag-row">
+        <span class="tag-row__label">Tags</span>
+        <div class="tags">
+          {% for tag in page.tags %}
+            <span class="tag">{{ tag }}</span>
+          {% endfor %}
+        </div>
+      </div>
+    {% endif %}
+  </div>
+</div>
+
+<div class="project-body">
+  {{ content }}
+</div>

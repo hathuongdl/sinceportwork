@@ -1,0 +1,30 @@
+// Rouge syntax highlighting — dark ocean theme
+.highlight {
+  background: #0D2137;
+  border-radius: $border-radius;
+  margin-bottom: $space-lg;
+  overflow: auto;
+
+  pre { margin: 0; padding: $space-lg; background: transparent; }
+
+  .c, .c1, .cm, .cs  { color: #6A9FB5; font-style: italic; }  // comments
+  .k, .kd, .kn, .kp  { color: #00B4CC; font-weight: bold; }   // keywords
+  .s, .s1, .s2, .sb  { color: #A8E6A3; }                       // strings
+  .n, .na, .nb, .nc  { color: #C9D1D9; }                       // names
+  .nf, .fm            { color: #79C0FF; }                       // functions
+  .mi, .mf, .mh, .mo { color: #FFA657; }                       // numbers
+  .o, .ow             { color: #00B4CC; }                       // operators
+  .p                  { color: #C9D1D9; }                       // punctuation
+  .nt                 { color: #7EE787; }                       // tag names
+  .nd                 { color: #D2A8FF; }                       // decorators
+  .nv, .vi, .vc      { color: #FFA657; }                       // variables
+  .err                { color: #FF7B72; }                       // errors
+  .gd                 { color: #FF7B72; background: rgba(255, 123, 114, 0.1); }
+  .gi                 { color: #7EE787; background: rgba(126, 231, 135, 0.1); }
+}
+
+// Inline code in content
+.project-body code,
+.post-content code {
+  font-size: 0.875em;
+}

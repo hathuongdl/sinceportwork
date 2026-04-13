@@ -1,0 +1,117 @@
+title: "BI Portfolio"
+description: "Business Intelligence Analysis — Data, Insights & Visualization"
+author:
+  name: "Ho Le Ha Thuong"
+  title: "Business Intelligence Analyst"
+  email: "thuongha.work@gmail.com"
+  linkedin: "https://www.linkedin.com/in/hthg2523/"
+  github: "https://github.com/hathuongdl"
+  avatar: "/assets/images/avatar.png"   # place your photo at assets/images/
+
+baseurl: ""
+url: "https://yourusername.github.io"
+
+# Plugins
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Collections
+collections:
+  notebooks:
+    output: true
+    permalink: /notebooks/:name/
+  sql:
+    output: true
+    permalink: /sql/:name/
+  visuals:
+    output: true
+    permalink: /visuals/:name/
+  results:
+    output: true
+    permalink: /results/:name/
+
+# Defaults
+defaults:
+  - scope:
+      path: ""
+      type: "notebooks"
+    values:
+      layout: "project"
+      category: "notebook"
+  - scope:
+      path: ""
+      type: "sql"
+    values:
+      layout: "project"
+      category: "sql"
+  - scope:
+      path: ""
+      type: "visuals"
+    values:
+      layout: "project"
+      category: "visual"
+  - scope:
+      path: ""
+      type: "results"
+    values:
+      layout: "project"
+      category: "result"
+
+# Work Experience Timeline
+experience:
+  - period: "2023 — Present"
+    role: "Senior Business Intelligence Analyst"
+    company: "Company Name"
+    type: "Full-time"
+    description: >
+      Lead BI initiatives across commercial and product teams. Build and maintain
+      executive dashboards in Tableau, own the data warehouse transformation layer
+      in dbt, and deliver monthly insights reports to C-suite stakeholders.
+    tags: [Tableau, dbt, BigQuery, SQL]
+
+  - period: "2021 — 2023"
+    role: "Business Intelligence Analyst"
+    company: "Company Name"
+    type: "Full-time"
+    description: >
+      Developed self-serve reporting infrastructure using Power BI and PostgreSQL.
+      Performed customer cohort and churn analyses that informed retention strategy,
+      reducing monthly churn by 4.5pp over two quarters.
+    tags: [Power BI, PostgreSQL, Python]
+
+  - period: "2019 — 2021"
+    role: "Data Analyst"
+    company: "Company Name"
+    type: "Full-time"
+    description: >
+      Owned weekly and monthly performance reports for the marketing team.
+      Built automated ETL pipelines in Python and designed A/B test frameworks
+      to evaluate campaign effectiveness.
+    tags: [Python, MySQL, Excel, "A/B Testing"]
+
+  - period: "2015 — 2019"
+    role: "B.Sc. in Information Systems"
+    company: "University Name"
+    type: "education"
+    description: >
+      Graduated with honours. Thesis on predictive modelling for customer lifetime value
+      using logistic regression and decision trees.
+    tags: []
+
+# Build
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - .git
+  - Dockerfile
+  - docker-compose.yml
