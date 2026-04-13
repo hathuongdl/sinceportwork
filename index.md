@@ -12,8 +12,8 @@ title: Home
       Browse my notebooks, SQL scripts, dashboards, and analysis reports below.
     </p>
     <div class="hero-actions">
-      <a href="/results" class="btn btn--primary">View Results</a>
-      <a href="/about" class="btn btn--outline">About Me</a>
+      <a href="{{ '/results' | relative_url }}" class="btn btn--primary">View Results</a>
+      <a href="{{ '/about' | relative_url }}" class="btn btn--outline">About Me</a>
     </div>
   </div>
 </section>

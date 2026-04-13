@@ -9,7 +9,7 @@ author:
   avatar: "/assets/images/avatar.png"   # place your photo at assets/images/
 
 baseurl: "buffalo-portfolio"
-url: "https://yourusername.github.io"
+url: "https://hathuongdl.github.io"
 
 # Plugins
 plugins:
@@ -61,43 +61,46 @@ defaults:
 
 # Work Experience Timeline
 experience:
-  - period: "2023 — Present"
-    role: "Senior Business Intelligence Analyst"
-    company: "Company Name"
-    type: "Full-time"
-    description: >
-      Lead BI initiatives across commercial and product teams. Build and maintain
-      executive dashboards in Tableau, own the data warehouse transformation layer
-      in dbt, and deliver monthly insights reports to C-suite stakeholders.
-    tags: [Tableau, dbt, BigQuery, SQL]
-
-  - period: "2021 — 2023"
+  - period: "Nov 2025 — Present"
     role: "Business Intelligence Analyst"
-    company: "Company Name"
+    company: "Zalo"
     type: "Full-time"
-    description: >
-      Developed self-serve reporting infrastructure using Power BI and PostgreSQL.
-      Performed customer cohort and churn analyses that informed retention strategy,
-      reducing monthly churn by 4.5pp over two quarters.
-    tags: [Power BI, PostgreSQL, Python]
+    location: "Ho Chi Minh City, Vietnam · On-site"
+    bullets: []
+    tags: []
 
-  - period: "2019 — 2021"
-    role: "Data Analyst"
-    company: "Company Name"
-    type: "Full-time"
-    description: >
-      Owned weekly and monthly performance reports for the marketing team.
-      Built automated ETL pipelines in Python and designed A/B test frameworks
-      to evaluate campaign effectiveness.
-    tags: [Python, MySQL, Excel, "A/B Testing"]
+  - period: "May 2025 — Oct 2025"
+    role: "Data Analyst Intern"
+    company: "Abbott"
+    type: "Internship"
+    location: "Ho Chi Minh City, Vietnam · On-site"
+    bullets:
+      - "Tracked daily trade program performance (penetration package, value per store, CLP vs. Non-CLP behavior) using Excel and analytical frameworks"
+      - "Automated daily data extraction from Qlik & DMS using Python/Power Query, reducing manual workload and ensuring consistent data updates"
+      - "Built and optimized Power BI dashboards, enhancing visibility of program effectiveness across regions"
+      - "Conducted penetration and value-per-store analyses to identify underperforming areas, supporting targeted actions to uplift in-store engagement"
+    tags: [Excel, "Power BI", Python, "Power Query", Qlik]
 
-  - period: "2015 — 2019"
-    role: "B.Sc. in Information Systems"
-    company: "University Name"
+  - period: "Sep 2024 — Apr 2025"
+    role: "PRG Data Analyst Intern"
+    company: "Gameloft Vietnam"
+    type: "Internship"
+    location: "Ho Chi Minh City, Vietnam · On-site"
+    bullets:
+      - "Project: Applaydu, Applaydu and Friends"
+      - "Developed dashboards in Metabase, delivering real-time game performance insights for cross-functional teams"
+      - "Executed SQL optimization & migration from Snowflake to Google BigQuery, improving query efficiency"
+      - "Supported A/B test analytics for Play Hub (new UX/UI upgrade), analyzing user interactions to assess feature adoption, retention, and engagement patterns"
+      - "Automated data crawling pipelines, enhancing user download tracking"
+    tags: [SQL, Metabase, BigQuery, Snowflake, Python, "A/B Testing"]
+
+  - period: "Sep 2021 — Aug 2025"
+    role: "Bachelor's degree, International Business"
+    company: "UEH - International School of Business"
     type: "education"
-    description: >
-      Graduated with honours. Thesis on predictive modelling for customer lifetime value
-      using logistic regression and decision trees.
+    location: ""
+    bullets:
+      - "Grade: 3.44 / 4.0 (Distinction)"
     tags: []
 
 # Build

@@ -197,6 +197,12 @@
   font-size: $font-size-sm;
   font-weight: 600;
   color: $color-text-muted;
+  margin-bottom: $space-xs;
+}
+
+.timeline-location {
+  font-size: 0.75rem;
+  color: $color-text-muted;
   margin-bottom: $space-sm;
 }
 
@@ -205,4 +211,18 @@
   color: $color-text;
   line-height: 1.7;
   margin-bottom: $space-md;
+}
+
+.timeline-bullets {
+  margin: $space-sm 0 $space-md $space-md;
+  padding: 0;
+  list-style: disc;
+
+  li {
+    font-size: $font-size-sm;
+    color: $color-text;
+    line-height: 1.7;
+    margin-bottom: $space-xs;
+    padding-left: $space-xs;
+  }
 }

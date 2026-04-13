@@ -100,7 +100,14 @@ description: Business Intelligence Analyst — background, skills, and experienc
             <div class="timeline-period">{{ item.period }}</div>
             <h3 class="timeline-role">{{ item.role }}</h3>
             <p class="timeline-company">{{ item.company }}{% if item.type != 'education' %} · {{ item.type }}{% endif %}</p>
-            <p class="timeline-desc">{{ item.description }}</p>
+            {% if item.location %}<p class="timeline-location">{{ item.location }}</p>{% endif %}
+            {% if item.bullets.size > 0 %}
+            <ul class="timeline-bullets">
+              {% for bullet in item.bullets %}
+              <li>{{ bullet }}</li>
+              {% endfor %}
+            </ul>
+            {% endif %}
             {% if item.tags.size > 0 %}
             <div class="tags">
               {% for tag in item.tags %}
